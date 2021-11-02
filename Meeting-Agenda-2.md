@@ -1,27 +1,26 @@
 
 # Meeting Agenda
-#### Date/Location: 13-Aug-2020, Discord 
+#### Date/Location: 10-Sept-2021, ZOOM 
 
- Information Updates/Reminders 
-============================= 
-* The next 1 week, we are going to work on a used case diagram, use case details and UI draft.
+ Information Updates/Reminders:
 
+* The next 2 weeks, we are going to work on a Software Requirement Specification (SRS) 
 
-Decisions Needed 
-================ 
+Decisions Needed:
+ 
 * Decision about the Coding Standard that the team will be using in the project. 
 
-* Decision about the Documentation Tool that the team will use in the project. 
+* Decision about the Use Case Diagram, Sequence diagram, UI draft.
 
-General Items 
-============= 
+General Items:
+ 
 * Allocate two members to create Use case diagram.
 
-* Allocate two/three members to complete the use case details.
+* Allocate three members to complete the use case details.
 
-* Each member should come up with their UI (User Interface) draft.
+* Each member should come up with Sequence Diagram & Class diagram.
 
-* Allocate one/two members to design homepage UI (User Interface) draft. 
+
 
 
 
