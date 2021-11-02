@@ -1,2 +1,2 @@
-Welcome to the fastfood-billing wiki!
-![](https://github.com/Ravin98/fastfood-billing/blob/main/wiki_images/26.jpg)
+# Welcome to the fastfood-billing Management System wiki!
+![](https://github.com/Ravin98/fastfood-billing/blob/main/wiki_images/Home.PNG)
