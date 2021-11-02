@@ -37,6 +37,5 @@ Because exceptions should be classes, the class naming convention applies here. 
 ### Indentation:
 Use 4 spaces per indentation level.
 #### Example:
-if (thisOneThing and <br/>
-….thatAnotherThing): <br/>
+if (thisOneThing and thatAnotherThing): <br/>
 ….do_something() <br/>
