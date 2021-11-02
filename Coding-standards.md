@@ -2,13 +2,13 @@
 ### Naming Conventions:
 
 ### Variable Name:
-Variable name should in lower case. For multiple word variable the should in **“lower_case_with_underscores”**. 
+Variable name should follow camelCase coding standard. For multiple word variable the first word should be in **“lower case”** and the next word will start with **capital letter**. 
 ##### Example: 
-price_of_tea_in_china<br/>
-my_name<br/>
+priceOfTeaInChina<br/>
+myName<br/>
 for Boolean type variable start with “is/has/have”. (if it’s not necessary then you can use general naming convention).<br/>
 Examples
-is_student = True
+isStudent = True
 
 ### Constants Name:
 Constants are usually defined on a module level and written in all capital letters with underscores separating words. <br/>
@@ -37,6 +37,6 @@ Because exceptions should be classes, the class naming convention applies here. 
 ### Indentation:
 Use 4 spaces per indentation level.
 #### Example:
-if (this_is_one_thing and <br/>
-….that_is_another_thing): <br/>
+if (thisOneThing and <br/>
+….thatAnotherThing): <br/>
 ….do_something() <br/>
